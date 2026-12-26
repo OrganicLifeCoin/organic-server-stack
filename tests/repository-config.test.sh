@@ -26,9 +26,9 @@ require_file Makefile
 
 require_line .env.example 'NETWORK=testnet'
 require_line .env.example 'NODE_RELEASE=v1.1.13-testnet'
-require_line .env.example 'WALLET_REF=0287605ffe4a007bef1cad56cce26a6770c54a43'
+require_line .env.example 'WALLET_REF=a5d47d84ddf44c8e8b8ea499cf3e1842d7fd6fc8'
 require_line .env.example 'RPC_BRIDGE_REF=545612e1b9ffb1e536cfc004900a91f814b3caed'
-require_line .env.example 'BLOCKBOOK_REF=41d89527cc6579ab06e42ca4a6ccb574ca16d59d'
+require_line .env.example 'BLOCKBOOK_REF=72ffceadc5bc54fb147fcfe7c490c2a3cddb2478'
 
 require_line .gitignore '.env'
 require_line .gitignore '.secrets/*'
