@@ -37,7 +37,10 @@
 	}
 
 	@walletPages path /wallet* /custody*
-	header @walletPages +Content-Security-Policy "form-action 'none'"
+	header @walletPages {
+		+Content-Security-Policy "form-action 'none'"
+		defer
+	}
 
 	@walletNoSlash path /wallet
 	handle @walletNoSlash {

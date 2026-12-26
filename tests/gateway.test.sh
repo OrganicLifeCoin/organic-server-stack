@@ -48,6 +48,12 @@ require_pattern "frame-ancestors 'none'"
 require_pattern "object-src 'none'"
 require_pattern "script-src 'self'"
 require_pattern "form-action 'none'"
+# The global response headers are deferred to clear Server. Apply the
+# wallet-specific policy last so that the global CSP cannot overwrite it.
+if ! sed -n '/header @walletPages {/,/}/p' "$caddyfile" | grep -Eq '^[[:space:]]+defer$'; then
+    echo 'The wallet CSP must be deferred.' >&2
+    exit 1
+fi
 require_pattern 'max_size 6MB'
 require_pattern 'respond.*200'
 
