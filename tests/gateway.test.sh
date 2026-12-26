@@ -31,7 +31,9 @@ require_pattern '@supply path /supply /api/supply /api/v1/supply /api/v2/supply 
 require_pattern '@mainnetDisabled path /mainnet\*'
 require_pattern 'handle @mainnetDisabled'
 require_pattern 'respond 404'
-require_pattern 'path /api\* /websocket'
+require_pattern 'path /api\* /websocket / /search\* /spending/\*'
+require_pattern "form-action 'self'"
+require_pattern '@walletPages path /wallet\* /custody\*'
 require_pattern 'reverse_proxy blockbook:9130'
 require_pattern 'path /wallet$'
 require_pattern 'handle_path /wallet/\*'

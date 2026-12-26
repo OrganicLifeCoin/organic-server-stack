@@ -70,13 +70,14 @@ Read the gateway health response:
 curl --fail http://127.0.0.1/healthz
 ```
 
-Open `http://SERVER_ADDRESS/` for the wallet. Open `http://SERVER_ADDRESS/blocks` for the explorer.
+Open `http://SERVER_ADDRESS/` for the explorer and `http://SERVER_ADDRESS/wallet/` for the browser wallet. Use HTTPS for public access.
 
 ## Public routes
 
 | Route | Service |
 | --- | --- |
-| `/` | OLC web wallet |
+| `/`, `/search/` | Explorer overview and search |
+| `/wallet/` | OLC web wallet |
 | `/testnet*` | Read-only RPC bridge |
 | `/api*` and `/websocket` | Blockbook API |
 | `/blocks`, `/block/*`, `/tx/*`, `/address/*` | OLC explorer |
